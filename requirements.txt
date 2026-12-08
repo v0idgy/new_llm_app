@@ -2,3 +2,8 @@ numpy
 pandas 
 scikit-learn
 google-genai
+pypdf 
+sentence-transformers
+langchain
+langchain-text-splitters 
+langchain-community
